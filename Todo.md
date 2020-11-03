@@ -4,3 +4,4 @@
 3. (2) remove dependency on lock file (instead, check if process is running with 'ps')
 4. (1) use pip instead of apt for loading python packages
 5. (3) enhance performance by minimizing traversing file tree
+6. (1) create lossy folder when not exist
