@@ -1,5 +1,5 @@
 (effort)
-* (1) create lossy folder when not exist
+* (1) create lossy folder when folder does not exist
 * (1) use pip instead of apt for loading python packages
 * (1) shorten message when embedding image
 * (1) show progress (verbose = 1): "(action) <Directory>"
