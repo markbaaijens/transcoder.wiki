@@ -1,6 +1,8 @@
 (effort)
 * (1) create lossy folder when not exist
 * (1) use pip instead of apt for loading python packages
+* (1) shorten message when embedding image
+* (1) show progress (verbose = 1): "(action) <Directory>"
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (1-3) bug: when changing one source-file, cover is not updated when transcoding; delete cover in transcoded tree; or, immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles()
 * (3) enhance performance by minimizing traversing file tree
