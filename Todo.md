@@ -5,6 +5,9 @@
 * (1) show progress (verbose = 1): "(action) [Directory]"
 * (1) remove warnings in code
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
-* (1-3) bug: when changing one source-file, cover is not updated when transcoding; delete cover in transcoded tree; or, immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles()
+  * show message when transcoder is in use
+* (1-3) bug: when changing one source-file, cover is not updated when transcoding; 
+  * (1) delete cover in transcoded tree; or
+  * (3) immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
 * (3) enhance performance by minimizing traversing file tree
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
