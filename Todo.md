@@ -11,3 +11,4 @@
   * (3) immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
 * (3) enhance performance by minimizing traversing file tree
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
+* (3) extract album art (cover.jpg) from audiofile when not present
