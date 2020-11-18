@@ -4,7 +4,6 @@
 * (1) shorten message when embedding image
 * (1) show progress (verbose = 1): "(action) [Directory]"
 * (1) remove warnings in code
-* (2) detect installed components on first run
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1-3) bug: when changing one source-file, cover is not updated when transcoding; 
@@ -13,3 +12,4 @@
 * (3) enhance performance by minimizing traversing file tree
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
 * (3) extract album art (cover.jpg) from audiofile when not present
+* (2) detect installed components on first run
