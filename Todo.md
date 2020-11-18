@@ -4,6 +4,7 @@
 * (1) shorten message when embedding image
 * (1) show progress (verbose = 1): "(action) [Directory]"
 * (1) remove warnings in code
+* (2) detect installed components on first run
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1-3) bug: when changing one source-file, cover is not updated when transcoding; 
