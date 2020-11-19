@@ -1,4 +1,5 @@
 (effort)
+* (1) remove message '- file transcoded' 
 * (1) create lossy folder when folder does not exist
 * (1) use pip instead of apt for loading python packages
 * (1) shorten message when embedding image
