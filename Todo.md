@@ -5,6 +5,7 @@
 * (1) shorten message when embedding image
 * (1) show progress (verbose = 1): "(action) [Directory]"
 * (1) remove warnings in code
+* (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * (2) sort all file operations by name
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
