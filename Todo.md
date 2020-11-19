@@ -8,6 +8,7 @@
 * (2) sort all file operations by name
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
+* (1) improve help on mp3-bitrate (show range instead of steps)
 * (1-3) bug: when changing one source-file, cover is not updated when transcoding; 
   * (1) delete cover in transcoded tree; or
   * (3) immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
