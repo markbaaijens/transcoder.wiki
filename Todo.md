@@ -1,12 +1,12 @@
 (effort)
 * (1) remove message '- file transcoded' 
-* (1) create lossy folder when folder does not exist
 * (1) use pip instead of apt for loading python packages
 * (1) shorten message when embedding image
 * (1) show progress (verbose = 1): "(action) [Directory]"
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
+* (1) create lossy folder when folder does not exist
 * (2) sort all file operations by name
 * (2) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
