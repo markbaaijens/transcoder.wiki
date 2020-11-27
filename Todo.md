@@ -11,6 +11,7 @@
 * (2) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
+  * rename mtranscoder.log => transcoder.log (modify existing tests)
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1) improve help on mp3-bitrate (show range instead of steps)
