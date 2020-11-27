@@ -8,10 +8,11 @@
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * (1) create lossy folder when folder does not exist
 * (2) sort all file operations by name
-* (2) refactoring
+* (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
   * rename mtranscoder.log => transcoder.log (modify existing tests)
+  * eliminate raw-parameter in log() function 
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1) improve help on mp3-bitrate (show range instead of steps)
