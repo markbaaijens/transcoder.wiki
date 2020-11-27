@@ -1,2 +1,2 @@
 1. [Todo](https://github.com/markbaaijens/transcoder/wiki/Todo)
-2. [New tests](https://github.com/markbaaijens/transcoder/wiki/New-tests)
+2. [Missing tests](https://github.com/markbaaijens/transcoder/wiki/Missing-tests)
