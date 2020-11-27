@@ -6,6 +6,7 @@
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * (1) remove lockfile when exiting prematurely
+* (3) add all missing tests
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
 * (2) sort all file operations by name
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
