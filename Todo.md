@@ -6,15 +6,17 @@
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * (1) remove lockfile when exiting prematurely
+* (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * (3) add all missing tests
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
+  * action = transcoding | embedding cover-art | cleanup
 * (2) sort all file operations by name
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
 * (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
-  * rename mtranscoder.log => transcoder.log (modify existing tests)
   * eliminate raw-parameter in log() function 
+  * rename copyCoverFiles to embedCoverArt (also update log-text)
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1) improve help on mp3-bitrate (show range instead of steps)
