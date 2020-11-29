@@ -7,6 +7,7 @@
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * (1) remove lockfile when exiting prematurely
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
+* (1) do not log to file when lockfile is found (just print to terminal)
 * (3) add all missing tests
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
