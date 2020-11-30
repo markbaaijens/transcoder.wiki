@@ -1,7 +1,10 @@
 (effort)
 * (1) remove message '- file transcoded' 
-* (1) use pip instead of apt for loading python packages
-* (1) shorten message when embedding image
+* (1) bug: when changing one source-file, cover is not updated when transcoding;
+  * quick fix: delete cover in transcoded tree (see below for structural solution)
+* (1) use pip as an alternative of apt for loading python package python3-mutagen
+* (1) shorten message when embedding image (2x); 
+  * Rename 'Copy cover files to lossy tree' => 'Embedd cover-art'
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
@@ -21,9 +24,8 @@
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1) improve help on mp3-bitrate (show range instead of steps)
-* (1-3) bug: when changing one source-file, cover is not updated when transcoding; 
-  * (1) delete cover in transcoded tree; or
-  * (3) immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
+* (3) bug: when changing one source-file, cover is not updated when transcoding; 
+  * immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
 * (3) enhance performance by minimizing traversing file tree
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
 * (3) extract album art (cover.jpg) from audiofile when not present
