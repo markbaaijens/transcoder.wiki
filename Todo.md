@@ -1,5 +1,4 @@
-(effort)
-# open for discussion
+(effort) $ = open for discussion
 * (1) remove message '- file transcoded' 
 * (1) bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
@@ -14,9 +13,9 @@
 * (1) do not log to file when lockfile is found (just print to terminal if verbose = 1)
 * (3) add all missing tests
 * (2) sort all file operations by name
-* #(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
+* $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
-* #(2) create lossy folder when folder does not exist; when not succeeding, exit
+* $(2) create lossy folder when folder does not exist; when not succeeding, exit
 * (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
