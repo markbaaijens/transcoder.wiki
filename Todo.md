@@ -13,9 +13,9 @@
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * (1) do not log to file when lockfile is found (just print to terminal)
 * (3) add all missing tests
+* (2) sort all file operations by name
 * #(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
-* (2) sort all file operations by name
 * #(2) create lossy folder when folder does not exist; when not succeeding, exit
 * (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
