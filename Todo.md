@@ -4,7 +4,7 @@
   * quick fix: delete cover in transcoded tree (see below for structural solution)
 * (1) use pip as an alternative of apt for loading python package python3-mutagen
 * (1) shorten message when embedding image (2x); 
-  * Rename 'Copy cover files to lossy tree' => 'Embedd cover-art'
+  * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
