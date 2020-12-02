@@ -11,6 +11,7 @@
 * (1) remove lockfile when exiting prematurely
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * (1) do not log to file when lockfile is found (just print to terminal if verbose = 1)
+* (1) correct exit level = 0 when ending without errors
 * (3) add all missing tests
 * (2) sort all file operations by name
 * $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
