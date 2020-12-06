@@ -1,6 +1,6 @@
 Todo:
-* rename to transcode.sh
-* modify script when log-file is renamed to transcoder.log
+* rename to transcode.sh; change comments & crontab
+* modify script when log-file is renamed to transcoder.log; change comments & crontab
 * variable $music_folder
 * execute subsequent commands such as chmod after transcoding only when transcoding has taking place 
   * by scanning log-file, search for 'transcoded to mp3: 0' or 'transcoded to ogg: 0'
