@@ -14,7 +14,7 @@
 * (1) counter for files where cover file is embedded
 * (1) correct exit level = 0 when ending without errors
 * (2) make all tests (really) idempotent & independent of flac-source 
-* (3) add all missing tests
+* (3) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * (2) sort all file operations by name
 * $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
