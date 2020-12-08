@@ -13,6 +13,7 @@
 * $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....
 * (1) counter for files where cover file is embedded
 * (1) correct exit level = 0 when ending without errors
+* (2) make all tests (really) idempotent & independent of flac-source 
 * (3) add all missing tests
 * (2) sort all file operations by name
 * $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
