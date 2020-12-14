@@ -13,7 +13,7 @@
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....
 * MvD - (1)[1] counter for files where cover file is embedded
-* MvD - (1) correct exit level = 0 when ending without errors
+* MvD - (1)[1] correct exit level = 0 when ending without errors
 * (2) make all tests (really) idempotent & independent of flac-source 
 * (3) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * (2) sort all file operations by name
