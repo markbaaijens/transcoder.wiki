@@ -1,4 +1,4 @@
-(estimated effort)[actual effort after execution]
+(estimated effort)[actual effort after execution]  
 (effort) $ = open for discussion
 * <del>(1)[1] remove message '- file transcoded' </del>
 * MvD - (1)[1] bug: when changing one source-file, cover is not updated when transcoding;
