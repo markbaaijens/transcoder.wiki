@@ -25,7 +25,8 @@ $(effort) = open for discussion
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
   * eliminate raw-parameter in log() function 
-  * rename copyCoverFiles to embedCoverArt (also update log-text)
+  * rename copyCoverFiles to embedCoverArt (also update log-text)  
+    * Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * (1) improve help on mp3-bitrate (show range instead of steps)
