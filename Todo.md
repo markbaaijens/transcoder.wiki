@@ -1,18 +1,18 @@
 (effort) $ = open for discussion
 * <del>(1) remove message '- file transcoded' </del>
-* (1) bug: when changing one source-file, cover is not updated when transcoding;
+* MvD - (1)[1] bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
 * (1) use pip as an alternative (not as a replacement) of apt for loading python package python3-mutagen
-* (1) shorten message when embedding image (2x); 
+* MvD - (1)[1] shorten message when embedding image (2x); 
   * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
 * (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
-* (1) remove lockfile when exiting prematurely
+* MvD - (1)[1] remove lockfile when exiting prematurely
   * atexit toepassen: https://docs.python.org/3/library/atexit.html
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....
-* (1) counter for files where cover file is embedded
+* MvD - (1) counter for files where cover file is embedded
 * (1) correct exit level = 0 when ending without errors
 * (2) make all tests (really) idempotent & independent of flac-source 
 * (3) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
