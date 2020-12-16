@@ -9,8 +9,7 @@ $(effort) = open for discussion
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
 * MvD - (1)[1] note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
-* <del>MvD - (1)[1] remove lockfile when exiting prematurely
-  * MvD - (3) atexit toepassen: https://docs.python.org/3/library/atexit.html</del>
+* <del>MvD - (1)[1] remove lockfile when exiting prematurely</del>
 * MvD - (1)[1] rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
 * DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....
 * <del>MvD - (1)[1] counter for files where cover file is embedded</del>
