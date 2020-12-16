@@ -8,7 +8,7 @@ $(effort) = open for discussion
   * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
 * (1) remove warnings in code
 * (1) check if unexpected errors are logged
-* (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
+* MvD - (1)[1] note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * MvD - (1)[1] remove lockfile when exiting prematurely
   * atexit toepassen: https://docs.python.org/3/library/atexit.html
 * (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)
