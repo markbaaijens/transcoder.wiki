@@ -1,19 +1,19 @@
 (*estimated effort*)[*actual effort after execution*]  
 $(effort) = open for discussion
-* <del>(1)[1] remove message '- file transcoded' </del>
-* MvD - (1)[1] bug: when changing one source-file, cover is not updated when transcoding;
+* <del>(1) remove message '- file transcoded' </del>
+* MvD - (1) #1 bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
-* DK - (1) use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)
-* MvD - (1)[2] shorten message when embedding image (2x); 
+* DK - (1) #2 use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)
+* MvD - (1) #3 shorten message when embedding image (2x); 
   * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
-* (1) remove warnings in code
-* (1) check if unexpected errors are logged
-* MvD - (1)[1] note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
-* <del>MvD - (1)[1] remove lockfile when exiting prematurely</del>
-* <del>MvD - (1)[1] rename mtranscoder.log => transcoder.log (modify existing tests/documentation)</del>
-* DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....
-* <del>MvD - (1)[1] counter for files where cover file is embedded</del>
-* <del>MvD - (1)[1] correct exit level = 0 when ending without errors</del>
+* (1) #4 remove warnings in code
+* (1) #5 check if unexpected errors are logged
+* MvD - #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
+* <del>MvD - (1) remove lockfile when exiting prematurely</del>
+* <del>MvD - (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)</del>
+* <del>DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....</del>
+* <del>MvD - (1) counter for files where cover file is embedded</del>
+* <del>MvD - (1) correct exit level = 0 when ending without errors</del>
 * (2) make all tests (really) idempotent & independent of flac-source 
 * (3) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * (2) sort all file operations by name
