@@ -3,7 +3,7 @@ $(effort) = open for discussion
 * <del>(1)[1] remove message '- file transcoded' </del>
 * MvD - (1)[1] bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
-* (1) use pip as an alternative (not as a replacement) of apt for loading python package python3-mutagen
+* DK - (1) use pip as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)
 * MvD - (1)[2] shorten message when embedding image (2x); 
   * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
 * (1) remove warnings in code
