@@ -5,4 +5,4 @@
 * check if tags in source are the same in transcoded file (mp3/ogg)
 * check if cover art is copied in the lossy tree(s)
 * check if copied cover art is actually embedded in the music file
-* count for album art embedded files (after counter is available in transcoder)
+* count for album art embedded files
