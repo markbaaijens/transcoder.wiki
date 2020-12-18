@@ -19,19 +19,19 @@ $(effort) = open for discussion
 * #9 (2) sort all file operations by name
 * #10 $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
-* @11 $(2) create lossy folder when folder does not exist; when not succeeding, exit
+* #11 $(2) create lossy folder when folder does not exist; when not succeeding, exit
 * #12 (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
   * eliminate raw-parameter in log() function 
   * rename copyCoverFiles to embedCoverArt (also update log-text)  
     * Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
-* (2) remove dependency on lock file (instead, check if process is running with 'ps')
+* #13 (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
-* (1) improve help on mp3-bitrate (show range instead of steps)
-* (3) bug: when changing one source-file, cover is not updated when transcoding; 
+* #14 (1) improve help on mp3-bitrate (show range instead of steps)
+* #15 (3) bug: when changing one source-file, cover is not updated when transcoding; 
   * immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
-* (3) enhance performance by minimizing traversing file tree
-* $(5) incorparate dr14 measuring; add to album-tag [DRxx]
-* (3) extract album art (cover.jpg) from audiofile when not present
-* (2) detect installed components on first run
+* #16 (3) enhance performance by minimizing traversing file tree
+* #17 $(5) incorparate dr14 measuring; add to album-tag [DRxx]
+* #18 (3) extract album art (cover.jpg) from audiofile when not present
+* #19 (2) detect installed components on first run
