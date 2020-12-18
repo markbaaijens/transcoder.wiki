@@ -14,13 +14,13 @@ $(effort) = open for discussion
 * <del>DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....</del>
 * <del>MvD - (1) counter for files where cover file is embedded</del>
 * <del>MvD - (1) correct exit level = 0 when ending without errors</del>
-* (5) make all tests (really) idempotent & independent of flac-source 
-* (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
-* (2) sort all file operations by name
-* $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
+* #7 (5) make all tests (really) idempotent & independent of flac-source 
+* #8(13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
+* #9 (2) sort all file operations by name
+* #10 $(2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
-* $(2) create lossy folder when folder does not exist; when not succeeding, exit
-* (3) refactoring
+* @11 $(2) create lossy folder when folder does not exist; when not succeeding, exit
+* #12 (3) refactoring
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
   * eliminate raw-parameter in log() function 
