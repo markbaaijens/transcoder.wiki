@@ -27,6 +27,7 @@ $(effort) = open for discussion
   * eliminate raw-parameter in log() function 
   * rename copyCoverFiles to embedCoverArt (also update log-text)  
     * Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
+  * make use of function main()
 * #13 (2) remove dependency on lock file (instead, check if process is running with 'ps')
   * show message when transcoder is in use
 * #14 (1) improve help on mp3-bitrate (show range instead of steps)
