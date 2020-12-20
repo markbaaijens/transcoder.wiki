@@ -6,7 +6,7 @@ $ = open for discussion
 * DK #2 (1) use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)
 * MvD #3 (1) shorten message when embedding image (2x); 
   * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
-* #4 (1) remove warnings in code
+* MvD #4 (1) remove warnings in code
 * #5 (1) check if unexpected errors are logged
 * MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
 * <del>MvD - (1) remove lockfile when exiting prematurely</del>
