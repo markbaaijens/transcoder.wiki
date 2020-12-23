@@ -8,7 +8,7 @@ $ = open for discussion
   * <del>Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'</del>
 * <del>MvD #4 (1) remove warnings in code</del>
 * #5 (1) check if unexpected errors are logged
-* MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
+* <del>MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level</del>
 * <del>MvD - (1) remove lockfile when exiting prematurely</del>
 * <del>MvD - (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)</del>
 * <del>DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....</del>
