@@ -1,7 +1,7 @@
 (*estimated effort*)  
 $ = open for discussion
 * <del>(1) remove message '- file transcoded' </del>
-* MvD #1 (1) bug: when changing one source-file, cover is not updated when transcoding;
+* #1 (1) bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
 * DK #2 (1) use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)
 * MvD #3 (1) shorten message when embedding image (2x); 
