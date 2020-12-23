@@ -4,8 +4,8 @@ $ = open for discussion
 * #1 (1) bug: when changing one source-file, cover is not updated when transcoding;
   * quick fix: delete cover in transcoded tree (see below for structural solution)
 * <del>DK #2 (1) use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)</del>
-* MvD #3 (1) shorten message when embedding image (2x); 
-  * Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'
+* <del>MvD #3 (1) shorten message when embedding image (2x);</del> 
+  * <del>Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'</del>
 * <del>MvD #4 (1) remove warnings in code</del>
 * #5 (1) check if unexpected errors are logged
 * MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level
