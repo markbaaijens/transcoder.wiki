@@ -7,7 +7,7 @@ $ = open for discussion
 * <del>MvD #3 (1) shorten message when embedding image (2x);</del> 
   * <del>Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'</del>
 * <del>MvD #4 (1) remove warnings in code</del>
-* #5 (1) check if unexpected errors are logged
+* <del>#5 (1) check if unexpected errors are logged</del>
 * <del>MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level</del>
 * <del>MvD - (1) remove lockfile when exiting prematurely</del>
 * <del>MvD - (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)</del>
