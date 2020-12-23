@@ -14,7 +14,7 @@ $ = open for discussion
 * <del>DK - $(1) do not log to file when lockfile is found (just print to terminal if verbose = 1)l maybe just change the message, something like "Starting transcoder. But....</del>
 * <del>MvD - (1) counter for files where cover file is embedded</del>
 * <del>MvD - (1) correct exit level = 0 when ending without errors</del>
-* DK #20 (1) example in readme: transcode simultaneously to mp3 AND ogg
+* <del>DK #20 (1) example in readme: transcode simultaneously to mp3 AND ogg</del>
 * #7 (5) make all tests (really) idempotent & independent of flac-source 
 * #8 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #9 (2) sort all file operations by name
