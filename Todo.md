@@ -4,7 +4,7 @@
 * #7 (5) make all tests (really) idempotent & independent of flac-source 
 * #8 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #9 (2) sort all file and directory operations by name
-* #12 (3) refactoring
+* #12 (3) refactoring https://github.com/markbaaijens/transcoder/issues/18#issue-774500617
   * rename all variable names to a yet to set standard
   * rename all function names (if needed) to a yet to set standard
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
