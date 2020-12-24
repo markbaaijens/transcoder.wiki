@@ -6,13 +6,16 @@ $ = open for discussion
 * #8 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #9 (2) sort all file operations by name
 * #12 (3) refactoring
-  * rename all variables to a yet to set standard
+  * rename all variable names to a yet to set standard
+  * rename all function names (if needed) to a yet to set standard
   * eliminate equal calls to transCodeFile in transCodeFileCheck 
   * eliminate transCodeFileCheck 
   * eliminate raw-parameter in log() function 
   * rename copyCoverFiles to embedCoverArt (also update log-text)  
     * Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
   * make use of function main()
+  * indentation 4 spaces
+  * remove all unneeded comments
 * #14 (1) improve help on mp3-bitrate (show range instead of steps)
 * #15 (3) bug: when changing one source-file, cover is not updated when transcoding; 
   * immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
