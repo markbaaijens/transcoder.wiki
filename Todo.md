@@ -1,16 +1,15 @@
 (*estimated effort*)  
 
 # Todo
-1. (5) make all tests (really) idempotent & independent of flac-source 
-1. (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
-1. #9 (2) sort all file and directory operations by name
-1. #18 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
-* #14 (1) improve help on mp3-bitrate (show range instead of steps)
-* #15 (3) bug: when changing one source-file, cover is not updated when transcoding; 
-  * immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
-* #16 (3) enhance performance by minimizing traversing file tree (see #15)
-* #18 (3) extract album art (cover.jpg) from audiofile when not present
-* #19 (2) detect installed components on first run
+* #1 (5) make all tests (really) idempotent & independent of flac-source 
+* #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
+* #3 (2) sort all file and directory operations by name
+* #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
+* #5 (1) improve help on mp3-bitrate (show range instead of steps)
+* #6 (3) bug: when changing one source-file, cover is not updated when transcoding; immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
+* #7 (3) enhance performance by minimizing traversing file tree (see #15)
+* #8 (3) extract album art (cover.jpg) from audiofile when not present
+* #9 (2) detect installed components on first run
 
 # Discussion
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
