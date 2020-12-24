@@ -32,14 +32,14 @@ $ = open for discussion
 * #17 $(5) incorparate dr14 measuring; add to album-tag [DRxx]
 
 # Done
-* <del>(1) remove message '- file transcoded' </del>
+* <del>MvD (1) remove message '- file transcoded' </del>
 * <del>MvD #1 (1) bug: when changing one source-file, cover is not updated when transcoding;</del>
   * <del>quick fix: delete cover in transcoded tree (see below for structural solution)</del>
 * <del>DK #2 (1) use pip3 as an alternative (not as a replacement) of apt for loading python package python3-mutagen (readme file)</del>
 * <del>MvD #3 (1) shorten message when embedding image (2x);</del> 
   * <del>Rename 'Copy cover files to lossy tree' => 'Embed cover-art to transcoded files'</del>
 * <del>MvD #4 (1) remove warnings in code</del>
-* <del>#5 (1) check if unexpected errors are logged</del>
+* <del>DK #5 (1) check if unexpected errors are logged</del>
 * <del>MvD #6 (1) note in readme: transcoder does NOT detect mp3 bitrate nor ogg quality level</del>
 * <del>MvD - (1) remove lockfile when exiting prematurely</del>
 * <del>MvD - (1) rename mtranscoder.log => transcoder.log (modify existing tests/documentation)</del>
