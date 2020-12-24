@@ -1,10 +1,10 @@
 (*estimated effort*)  
 
 # Todo
-* #7 (5) make all tests (really) idempotent & independent of flac-source 
-* #8 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
-* #9 (2) sort all file and directory operations by name
-* #18 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
+1. (5) make all tests (really) idempotent & independent of flac-source 
+1. (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
+1. #9 (2) sort all file and directory operations by name
+1. #18 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
 * #14 (1) improve help on mp3-bitrate (show range instead of steps)
 * #15 (3) bug: when changing one source-file, cover is not updated when transcoding; 
   * immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
