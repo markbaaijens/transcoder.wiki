@@ -13,7 +13,6 @@
 
 # Discussion
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
-  * show message when transcoder is in use
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
