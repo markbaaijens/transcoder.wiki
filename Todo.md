@@ -1,7 +1,7 @@
 (*estimated effort*)  
 
 # Todo
-* #1 (5) make all tests (really) idempotent & independent of flac-source 
+* #1 MvD (5) make all tests (really) idempotent & independent of flac-source 
 * #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
