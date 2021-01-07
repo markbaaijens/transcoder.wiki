@@ -1,7 +1,6 @@
 (*estimated effort*)  
 
 # Todo
-* #1 MvD (5) make all tests (really) idempotent & independent of flac-source 
 * #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
@@ -34,3 +33,5 @@
 * MvD (1) counter for files where cover file is embedded
 * MvD (1) correct exit level = 0 when ending without errors
 * DK (1) example in readme: transcode simultaneously to mp3 AND ogg
+* MvD (5) make all tests (really) idempotent & independent of flac-source 
+
