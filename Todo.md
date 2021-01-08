@@ -10,6 +10,9 @@
 * #8 (3) extract album art (cover.jpg) from audiofile when not present
 * #9 (2) detect required components on first run
 
+# Bugs
+* #1 MvD (1) embed and copy cover.jpg when date/size has changed
+
 # Discussion
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
