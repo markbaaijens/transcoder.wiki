@@ -6,5 +6,4 @@
 * #6 given all files when delete cover art from lossy tree then check if copied cover art is the same as the source
 * #7 given all files when delete lossy file then check if copied album art is actually embedded in the music file
 * #8 given all files when delete album art then number of files where album art is embedded (aka count) is equal with number of flacs
-
 * #X Wat kan nog meer getest worden... (Denk hier alvast over na. Dan bespreken we dit in de retrospective) [MvD]
