@@ -1,6 +1,6 @@
 * #1 MvD given all files when changed to newer date of flac then retranscode
 * #2 MvD given all files when changed to newer date of source cover.jpg then re-embed
-* #3 given all files when delete source file then delete lossy file
+* #3 MvD given all files when delete source file then delete lossy file
 * #4 given all files when delete source folder then delete lossy folder
 * #5 given all files when delete lossy file then check if tags in source are the same as mp3 and ogg file
 * #6 given all files when delete cover art from lossy tree then check if copied cover art is the same as the source
