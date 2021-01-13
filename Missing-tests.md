@@ -1,5 +1,5 @@
 
-* #5 given all files when delete lossless file and transcode then check if tags in mp3/ogg are the same as in source
+* #5 MvD given all files when delete tags in lossless file and transcode then check if tags in mp3/ogg are the same as in source
 * #6 given all files when delete cover art from lossy tree and transcode then check if copied cover art is the same as the source
 * #7 given all files when delete lossy file and transcode then check if copied album art is actually embedded in the music file
 * #8 given all files when delete album art and transcode then number of files where album art is embedded (aka count) is equal with number of flacs
