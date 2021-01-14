@@ -4,6 +4,7 @@
 * #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #11 (1) check whether all necessary tools for testing are mentioned in readme.md (e.a. ffmpeg)
 * #12 (1) switch OK/Fail with parameter in test results
+* #13 DK (1) bug: missing newlines in readme
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
@@ -11,9 +12,9 @@
 * #7 (3) enhance performance by minimizing traversing file tree (see #15)
 * #8 (3) extract album art (cover.jpg) from audiofile when not present
 * #9 (2) detect required components on first run
-* #10 MvD (1) bug: embed and copy cover.jpg when size has changed
 
 # Discussion
+* (1) bug: embed and copy cover.jpg when size has changed
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
