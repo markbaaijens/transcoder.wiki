@@ -2,7 +2,7 @@
 
 # Todo
 * #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
-* #12 (1) switch OK/Fail with parameter in test results
+* DK #12 (1) switch OK/Fail with parameter in test results
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
