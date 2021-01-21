@@ -2,7 +2,6 @@
 
 # Todo
 * #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
-* #11 DK (1) check whether all necessary tools for testing are mentioned in readme.md (e.a. ffmpeg)
 * #12 (1) switch OK/Fail with parameter in test results
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
@@ -38,4 +37,4 @@
 * DK (1) example in readme: transcode simultaneously to mp3 AND ogg
 * MvD (5) make all tests (really) idempotent & independent of flac-source
 * DK (1) bug: missing newlines in readme 
-
+* DK (1) check whether all necessary tools for testing are mentioned in readme.md (e.a. ffmpeg)
