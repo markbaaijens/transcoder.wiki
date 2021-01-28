@@ -1,6 +1,4 @@
 
-* #8 given all files when delete album art and transcode then number of files where album art is embedded (aka count) is equal with number of flacs
-
 # Done
 * MvD given all files when changed to newer date of flac then retranscode
 * MvD given all files when changed to newer date of source cover.jpg then re-embed
