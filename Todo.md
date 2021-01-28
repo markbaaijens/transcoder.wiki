@@ -1,7 +1,6 @@
 (*estimated effort*)  
 
 # Todo
-* #2 (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * #3 (2) sort all file and directory operations by name
 * #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
@@ -38,3 +37,4 @@
 * DK (1) bug: missing newlines in readme 
 * DK (1) check whether all necessary tools for testing are mentioned in readme.md (e.a. ffmpeg)
 * DK (1) switch OK/Fail with parameter in test results
+* MVD (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
