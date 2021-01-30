@@ -1,7 +1,7 @@
 (*estimated effort*)  
 
 # Todo
-* #4 (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
+* #4 MvD (3) [Refactoring](https://github.com/markbaaijens/transcoder/issues/18#issue-774500617)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
 * #6 (3) bug: when changing one source-file, cover is not updated when transcoding; immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); combine with 'minimizing traversing file tree'
 * #7 (3) enhance performance by minimizing traversing file tree (see #15)
