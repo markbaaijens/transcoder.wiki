@@ -2,7 +2,7 @@
 * <strike>#2 MvD rename all function names to PascalCase</strike>
 * <strike>#3 MvD eliminate equal calls to transCodeFile in transCodeFileCheck</strike>
 * <strike>#4 MvD eliminate transCodeFileCheck, move to calling code</strike>
-* #5 MvD eliminate raw-parameter in log() function; move to separate function compactPathName
+* <strinke>#5 MvD eliminate raw-parameter in log() function; move to separate function compactPathName</strike>
 * #6 eliminate forceConsole-parameter in log() function; move this code (print...) to main code
 
 ***
