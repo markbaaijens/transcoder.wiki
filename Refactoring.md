@@ -1,8 +1,8 @@
-* <strike>#1 MvD rename all variable names to camelCase</strike>
-* <strike>#2 MvD rename all function names to PascalCase</strike>
-* <strike>#3 MvD eliminate equal calls to transCodeFile in transCodeFileCheck</strike>
-* <strike>#4 MvD eliminate transCodeFileCheck, move to calling code</strike>
-* <strike>#5 MvD eliminate raw-parameter in log() function; move to separate function compactPathName</strike>
+# To Do
+* #2 DK rename all function names to PascalCase
+* #3 DK eliminate equal calls to transCodeFile in transCodeFileCheck
+* #4 DK eliminate transCodeFileCheck, move to calling code
+* #5 MvD eliminate raw-parameter in log() function; move to separate function compactPathName
 * #6 eliminate forceConsole-parameter in log() function; move this code (print...) to main code
 
 ***
@@ -13,3 +13,6 @@
 * #9 indentation 4 spaces
 * #10 remove all unneeded comments
 * #11 restructure if-structure around variable copyFile: do not use else (from if)
+
+# Done
+* #1 MvD rename all variable names to camelCase
