@@ -2,7 +2,7 @@
 * #2 DK Rename all function names to PascalCase
 * #3 DK Eliminate equal calls to transCodeFile in transCodeFileCheck
 * #4 DK Eliminate transCodeFileCheck, move to calling code
-* #5 MvD Eliminate raw-parameter in log() function; move to separate function compactPathName
+* #5 MvD Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
 * #6 Eliminate forceConsole-parameter in log() function; move this code (print...) to main code
 
 ***
