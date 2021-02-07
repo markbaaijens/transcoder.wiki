@@ -4,10 +4,9 @@
 * #4 DK Eliminate transCodeFileCheck, move to calling code
 * #5 MvD Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
 * #6 Eliminate forceConsole-parameter in log() function; move this code (print...) to main code
-
 ***
-
-* #12 Optimize if-statements
+* #12 Optimize cleanupLossyTree (duplicate code)
+* #13 Optimize if-statements (combine to 'or')
 * #7 Rename copyCoverFiles to embedCoverArt (also update log-text)
      - Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
 * #8 Make use of function main()
