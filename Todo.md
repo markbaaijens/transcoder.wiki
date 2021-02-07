@@ -5,7 +5,7 @@
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
 * #6 (3) bug: when changing one source-file, cover is not updated when transcoding; immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles()
 * #8 (3) extract album art (cover.jpg) from audiofile when not present
-* #9 (2) detect required components on first run
+
 
 # Discussion
 * (1) bug: embed and copy cover.jpg when size has changed
@@ -14,6 +14,7 @@
   * action = transcoding | embedding cover-art | cleanup
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
+* (2) detect required components on first run
 
 # Done
 * MvD (1) remove message '- file transcoded'
