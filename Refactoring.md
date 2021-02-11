@@ -5,8 +5,7 @@
 ***
 * #12 Optimize cleanupLossyTree (duplicate code)
 * #13 Optimize if-statements (combine to 'or')
-* #7 Rename copyCoverFiles to embedCoverArt (also update log-text)
-     - Is "Cover" niet te verwarrend met covernummer? Refactor suggestie: Cover => AlbumArt
+* #7 Rename copyCoverFiles to embedAlbumArt (also update log-text)
 * #8 Make use of function main()
 * #9 Indentation 4 spaces
 * #10 Remove all unneeded comments
