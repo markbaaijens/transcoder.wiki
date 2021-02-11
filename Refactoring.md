@@ -2,7 +2,6 @@
 * #2 DK Rename all function names to PascalCase (existing commit)
 * #3 DK Eliminate equal calls to transCodeFile in transCodeFileCheck (existing commit)
 * #4 DK Eliminate transCodeFileCheck, move to calling code (existing commit)
-***
 * #12 Optimize cleanupLossyTree (duplicate code)
 * #13 Optimize if-statements (combine to 'or')
 * #7 Rename copyCoverFiles to embedAlbumArt (also update log-text); rename 'cover art' to 'album art'
