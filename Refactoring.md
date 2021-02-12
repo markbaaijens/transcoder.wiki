@@ -11,7 +11,7 @@
 * #11 Restructure if-structure around variable copyFile: do not use else (from if)
 
 # Discussion
-* MvD Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
+* Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
 * Eliminate forceConsole-parameter in log() function; move this code (print...) to main code
 
 # Done
