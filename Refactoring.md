@@ -1,5 +1,4 @@
 # To Do
-* #2 MvD Rename all function names to PascalCase (existing commit)
 * #3 MvD Eliminate equal calls to transCodeFile in transCodeFileCheck (existing commit)
 * #4 MvD Eliminate transCodeFileCheck, move to calling code (existing commit)
 * #12 Optimize cleanupLossyTree (duplicate code)
@@ -19,3 +18,4 @@
 
 # Done
 * #1 MvD rename all variable names to camelCase
+* #2 MvD Rename all function names to PascalCase
