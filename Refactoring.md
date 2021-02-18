@@ -1,5 +1,4 @@
 # To Do
-* #12 Optimize cleanupLossyTree (duplicate code)
 * #13 Optimize if-statements (combine to 'or')
 * #7 Rename copyCoverFiles to embedAlbumArt (also update log-text); rename 'cover art' to 'album art'
 * #8 Make use of function main()
