@@ -10,10 +10,10 @@
 * Change LogFileName() to ternary condition => def LogFileName(): return '' if logDir != '' else os.path.join(logDir,  constLogFileName)
 
 # Done
-* #1 MvD rename all variable names to camelCase
-* #2 MvD Rename all function names to PascalCase
-* #3 MvD Eliminate equal calls to transCodeFile in transCodeFileCheck
-* #4 MvD Eliminate transCodeFileCheck, move to calling code
-* #13 MvD Optimize if-statements (combine to 'or')
-* #11 MvD Restructure if-structure around variable copyFile: do not use else (from if)
+* MvD rename all variable names to camelCase
+* MvD Rename all function names to PascalCase
+* MvD Eliminate equal calls to transCodeFile in transCodeFileCheck
+* MvD Eliminate transCodeFileCheck, move to calling code
+* MvD Optimize if-statements (combine to 'or')
+* MvD Restructure if-structure around variable copyFile: do not use else (from if)
 * #7 MvD Rename copyCoverFiles to embedAlbumArt (also update log-text); rename 'cover art' to 'album art'
