@@ -2,6 +2,7 @@
 
 # Todo
 * #4 MvD (3) [Refactoring](https://github.com/markbaaijens/transcoder/wiki/Refactoring)
+* #9 (1) Bug: refactor given_all_files_when_delete_source_file_then_delete_lossy_file (do not delete existing flac-file)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
 * #6 (3) bug: when changing one source-file, cover is not updated when transcoding; immediately embed cover on transcoding by incorparating copyCoverFiles() into transCodeFiles(); beware, existing test may fail
 * #8 (3) extract album art (cover.jpg) from audiofile when not present
