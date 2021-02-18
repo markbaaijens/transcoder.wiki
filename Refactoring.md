@@ -17,4 +17,4 @@
 * #3 MvD Eliminate equal calls to transCodeFile in transCodeFileCheck
 * #4 MvD Eliminate transCodeFileCheck, move to calling code
 * #13 MvD Optimize if-statements (combine to 'or')
-* #11 Restructure if-structure around variable copyFile: do not use else (from if)
+* #11 MvD Restructure if-structure around variable copyFile: do not use else (from if)
