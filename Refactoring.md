@@ -1,5 +1,4 @@
 # To Do
-* #8 Make use of function main()
 * #9 Indentation 4 spaces
 * #10 Remove all unneeded comments (team programming)
 
@@ -17,3 +16,4 @@
 * MvD Optimize if-statements (combine to 'or')
 * MvD Restructure if-structure around variable copyFile: do not use else (from if)
 * MvD Rename copyCoverFiles to embedAlbumArt (also update log-text); rename 'cover art' to 'album art'
+* MB Make use of function main()
