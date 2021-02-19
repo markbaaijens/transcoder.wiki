@@ -1,7 +1,7 @@
 # To Do
 * #8 Make use of function main()
 * #9 Indentation 4 spaces
-* #10 Remove all unneeded comments (all programming)
+* #10 Remove all unneeded comments (team programming)
 
 # Discussion
 * Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
