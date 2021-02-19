@@ -4,7 +4,6 @@
 # Backlog
 * Eliminate raw-parameter in log() function; move to separate function compactPathName (existing commit is not useable)
 * Eliminate forceConsole-parameter in log() function; move this code (print...) to main code
-## Suggestion
 * Change LogFileName() to ternary condition => def LogFileName(): return '' if logDir != '' else os.path.join(logDir,  constLogFileName)
 
 # Done
