@@ -8,7 +8,7 @@
 * #8 (3) extract album art (cover.jpg) from audiofile when not present
 
 
-# Discussion
+# Backlog
 * (1) bug: embed and copy cover.jpg when size has changed
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
