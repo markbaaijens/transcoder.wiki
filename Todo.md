@@ -2,7 +2,6 @@
 
 # Todo
 * #4 MvD (3) [Refactoring](https://github.com/markbaaijens/transcoder/wiki/Refactoring)
-* #5 (1) improve help on mp3-bitrate (show range instead of steps)
 
 # Backlog
 * (3) extract album art (cover.jpg) from audiofile when not present
@@ -14,6 +13,7 @@
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
 * (2) detect required components on first run
+* (1) mp3-bitrate (show range instead of steps)
 
 # Done
 * MvD (1) remove message '- file transcoded'
