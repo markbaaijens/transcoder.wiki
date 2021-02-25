@@ -13,7 +13,8 @@
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
 * (5) incorparate dr14 measuring; add to album-tag [DRxx]
 * (2) detect required components on first run
-* (1) mp3-bitrate (show range instead of steps)
+* (1) mp3-bitrate not in steps; offer a range
+* (2) offer VBR (variable bit rate) for MP3 transcoding
 
 # Done
 * MvD (1) remove message '- file transcoded'
