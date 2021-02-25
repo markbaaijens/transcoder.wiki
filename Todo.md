@@ -2,7 +2,6 @@
 
 # Todo
 * #4 MvD (3) [Refactoring](https://github.com/markbaaijens/transcoder/wiki/Refactoring)
-* #9 (2) Bug: refactor given_all_files_when_delete_source_file_then_delete_lossy_file (do not delete existing flac-file)
 * #5 (1) improve help on mp3-bitrate (show range instead of steps)
 
 # Backlog
@@ -38,3 +37,4 @@
 * DK (1) switch OK/Fail with parameter in test results
 * MVD (13) add all missing tests, see https://github.com/markbaaijens/transcoder/wiki/Missing-tests
 * MvD (2) sort all file and directory operations by name
+* MvD (2) Bug: refactor given_all_files_when_delete_source_file_then_delete_lossy_file (do not delete existing flac-file)
