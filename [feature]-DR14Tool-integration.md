@@ -1,6 +1,6 @@
 # Description
 
-Integrate DR14Tool(https://github.com/markbaaijens/dr14tool) into RP Music Server so that RP Music Server will automatically measure DR-values whenever there is a change in the losless-tree. 
+Integrate [DR14Tool](https://github.com/markbaaijens/dr14tool) into RP Music Server so that RP Music Server will automatically measure DR-values whenever there is a change in the losless-tree. 
 
 # Functions
 * while scanning the source-tree, dr14.txt is created if it does not exist
