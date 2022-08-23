@@ -6,11 +6,9 @@
 # Backlog
 * (3) extract album art (cover.jpg) from audiofile when not present
 * (1) bug: embed and copy cover.jpg when size has changed
-* (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
   * action = transcoding | embedding cover-art | cleanup
 * (2) create lossy folder when folder does not exist; when not succeeding, exit
-* (5) incorparate dr14 measuring; add to album-tag [DRxx]
 * (2) detect required components on first run
 * (1) mp3-bitrate not in steps; offer a range
 * (2) offer VBR (variable bit rate) for MP3 transcoding
