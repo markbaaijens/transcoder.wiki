@@ -5,7 +5,6 @@
 
 # Backlog
 * (3) extract album art (cover.jpg) from audiofile when not present
-* (3) when changing one source-file, cover is not updated when transcoding; immediately embed cover on transcoding by calling UpdateCoverMp3(lossyFileFullFileName, lossyCoverFullFileName) if lossyCoverFullFileName exists; increase coverEmbeddedCount; beware, existing test may fail
 * (1) bug: embed and copy cover.jpg when size has changed
 * (2) remove dependency on lock file (instead, check if process is running with 'ps')
 * (2) show progress (verbose = 1): "(action) [Directory]"; do NOT log to logfile
